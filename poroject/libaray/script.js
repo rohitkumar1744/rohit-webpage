@@ -11,6 +11,7 @@ let books = JSON.parse(localStorage.getItem("libraryBooks")) || [
         status: "Available"
     },
 
+    
     {
         id: 2,
         title: "Atomic Habits",
